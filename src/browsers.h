@@ -57,7 +57,7 @@ KeyResult recover_key(const std::wstring& user_data, const std::wstring& browser
 void harvest(const Target& t, Sink& sink, const std::wstring& temp_root);
 
 // Decrypts one encrypted column value. Empty result on failure.
-td::string decrypt_value(const Byte& in, const KeyResult& legacy, const KeyResult& abe,
+std::string decrypt_value(const Byte& in, const KeyResult& legacy, const KeyResult& abe,
                           bool strip_prefix = true);
 
 } // namespace vsp::browsers
